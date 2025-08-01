@@ -1,0 +1,7 @@
+*.key
+*.pem
+*.gpg
+*.swp
+*.swo
+*~
+.cache/
